@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-photologue"
+dynamic = ["version"]
+description = "Powerful image management for the Django web framework."
+authors = [
+    {name = "Justin Driscoll", email = "justin@driscolldev.com"},
+    {name = "Marcos Daniel Petry", email = "marcospetry@gmail.com"},
+    {name = "Richard Barran", email = "richard@arbee-design.co.uk"},
+]
+dependencies = [
+    "Pillow>=10",
+    "django-sortedm2m>=4.0.0",
+    "ExifRead>=3",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Framework :: Django",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: BSD License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 2.7",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.4",
+    "Programming Language :: Python :: 3.5",
+    "Programming Language :: Python :: 3.6",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/richardbarran/django-photologue"
+
+[tool.setuptools]
+include-package-data = true
+zip-safe = false
+
+[tool.setuptools.dynamic]
+version = {attr = "photologue.__version__"}
+
+[tool.setuptools.packages.find]
+exclude = ["example_project*"]
