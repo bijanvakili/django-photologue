@@ -4,4 +4,3 @@
 # no Pillow version that meets both requirements.
 Pillow>=10
 django-sortedm2m>=4.0.0 # Support for Django 5.1.
-ExifRead>=3
